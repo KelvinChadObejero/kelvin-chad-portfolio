@@ -2,6 +2,8 @@
 
 A personal developer portfolio with a custom visual identity, an interactive particle sculpture, project case studies, and optional synthesized sound effects.
 
+**[View the live portfolio](https://kelvin-chad-portfolio.vercel.app)** · [Browse the source](https://github.com/KelvinChadObejero/kelvin-chad-portfolio)
+
 ## Experience
 
 - Responsive dark-green and lime interface with custom typography and project illustrations.
